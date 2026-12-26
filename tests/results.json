@@ -1,0 +1,176 @@
+{
+  "status": "PASS",
+  "scope": "Partial formalization with separate finite tests",
+  "python": "3.12.16",
+  "z3_solver": "4.13.3",
+  "lean": {
+    "version": "Lean (version 3.51.1, commit cce7990ea86a, Release)",
+    "type_checked": true,
+    "axioms_inspected": [
+      "SRAP.iterate",
+      "SRAP.caps",
+      "SRAP.shorten",
+      "SRAP.splice",
+      "SRAP.first_entry",
+      "SRAP.open_cycle",
+      "SRAP.glue",
+      "SRAP.reach_cut",
+      "SRAP.joint",
+      "SRAP.flag_merge",
+      "SRAP.sum_bound",
+      "SRAP.budget",
+      "SRAP.telescope",
+      "SRAP.up_depth",
+      "SRAP.reattach",
+      "SRAP.choose_crossing",
+      "SRAP.exact_drop",
+      "SRAP.untouched",
+      "SRAP.reverse_path",
+      "SRAP.blocked_path",
+      "SRAP.span_filled",
+      "SRAP.drop_criterion",
+      "SRAP.trap"
+    ],
+    "standard_dependencies": [
+      "classical.choice",
+      "propext",
+      "quot.sound"
+    ],
+    "declared_theorems": 30,
+    "log": [
+      "no axioms",
+      "no axioms",
+      "no axioms",
+      "classical.choice",
+      "quot.sound",
+      "propext",
+      "classical.choice",
+      "quot.sound",
+      "propext",
+      "no axioms",
+      "classical.choice",
+      "quot.sound",
+      "propext",
+      "classical.choice",
+      "quot.sound",
+      "propext",
+      "classical.choice",
+      "quot.sound",
+      "propext",
+      "no axioms",
+      "no axioms",
+      "no axioms",
+      "propext",
+      "no axioms",
+      "classical.choice",
+      "quot.sound",
+      "propext",
+      "no axioms",
+      "classical.choice",
+      "quot.sound",
+      "propext",
+      "no axioms",
+      "no axioms",
+      "classical.choice",
+      "quot.sound",
+      "propext",
+      "classical.choice",
+      "quot.sound",
+      "propext",
+      "classical.choice",
+      "quot.sound",
+      "propext",
+      "classical.choice",
+      "quot.sound",
+      "propext"
+    ]
+  },
+  "symbolic": {
+    "solver": "Z3 4.13.3",
+    "refutations": 55,
+    "negative_controls": 5,
+    "all_premises_satisfiable": true
+  },
+  "smt2_replayed": 60,
+  "initialization": {
+    "seed": 20261226,
+    "price_tables": 300,
+    "tree_counts_k2_to_k7": [
+      1,
+      2,
+      5,
+      14,
+      42,
+      132
+    ],
+    "tight_root_direction_subdivision_cases": 140,
+    "mismatches": 0
+  },
+  "thin_optimizer": {
+    "instances": 344,
+    "nonzero_optima": 296,
+    "feasible_subsets": 12514,
+    "subsets_examined": 72148,
+    "table_entries": 46998,
+    "mismatches": 0,
+    "seed": 20261225
+  },
+  "normalization": {
+    "checked": 96854,
+    "multiple_blocks": 8773,
+    "physical_subset": 492,
+    "random_cases": 20000,
+    "seed": 20261001,
+    "mismatches": 0
+  },
+  "tight": {
+    "instances": [
+      {
+        "ring": 5,
+        "opt": 5,
+        "ratio": "26/25",
+        "nonempty_masks": 15,
+        "edge_subsets": 512
+      },
+      {
+        "ring": 6,
+        "opt": 6,
+        "ratio": "10/9",
+        "nonempty_masks": 31,
+        "edge_subsets": 2048
+      },
+      {
+        "ring": 7,
+        "opt": 7,
+        "ratio": "57/49",
+        "nonempty_masks": 63,
+        "edge_subsets": 8192
+      },
+      {
+        "ring": 8,
+        "opt": 8,
+        "ratio": "77/64",
+        "nonempty_masks": 127,
+        "edge_subsets": 32768
+      },
+      {
+        "ring": 9,
+        "opt": 9,
+        "ratio": "100/81",
+        "nonempty_masks": 255,
+        "edge_subsets": 131072
+      }
+    ],
+    "nonempty_targets": 491,
+    "edge_subsets": 174592
+  },
+  "source_sha256": {
+    "../src/PaperCore.lean": "610c176d39c8c9716c125292ef9c638e59b753db338003dcd10eeeb4113742a8",
+    "formal.py": "63848037233820230974305a29235f2a455a2df472dbe4db1743c68ee20857e6",
+    "initial.py": "3dabc0bbf0a44984e03092977b926782d39d5c5a71f642a2939171b3e03fcaef",
+    "normalize.py": "f695a397ad489d700a69005308b018e5a1ab3a60b34726d79b8e9ec65ce4c61c",
+    "thin_oracle.py": "a0c1c154657d36674e060f245d88eaab786083b593b6821b454240046a95c3a3",
+    "tight.py": "1e323b1236bfbdc122c14a5acc19ae8b18f5fc2f3a4f6b6ec0e583b56dbf78b5",
+    "check.py": "c3baf82dddc1a0cc3f029300c930284ead36e0cfe3c7d2098986de2740bc4c88"
+  }
+}

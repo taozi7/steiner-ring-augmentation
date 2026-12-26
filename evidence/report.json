@@ -1,0 +1,953 @@
+{
+  "status": "PASS",
+  "scope": "Conditional graph-to-search theorem and subsidiary theorems. See SCOPE.md.",
+  "lean": "Lean (version 3.51.1, commit cce7990ea86a, Release)",
+  "mathlib3_commit": "65a1391a0106c9204fe45bc73a039f056558cb83",
+  "trust_zero_on_import": true,
+  "modules": 32,
+  "theorems": 225,
+  "from_previous_core": 30,
+  "kernel_declarations_including_dependencies": 9681,
+  "exported_axioms": [
+    "classical.choice",
+    "propext",
+    "quot.sound"
+  ],
+  "export_sha256": "37f08b8d58d49b6e78ef54d46fec482d9f56b971e56acdfc690bab904e8ffce3",
+  "sources": {
+    "Accounting.lean": "2763621a7e261818f4be49530fb1dcf764f968548f9f1c2ca3ac7e169762fdc9",
+    "Algorithm.lean": "af15692dd02debbf0e04e5c301ced4b2816658fcb595c0ba0ba4f95caaee6489",
+    "Barrier.lean": "9c15398dcee44f9432d72eb64613f2b726e5cc88860af460359c3ba46591f4b9",
+    "Base.lean": "3cbbc14cbd2cefc0308a80961992562e877acba5676c5f7276a2ddcb9e61d41d",
+    "Blocks.lean": "5a787435561869eb8706b163faa3d5407d73ba96cbd23977f7d338544b81cfc0",
+    "Cuts.lean": "57cc65498bcac37061676ced569bb8eece64a6018808943b1c0d107977813887",
+    "Decomposition.lean": "6626930b69939643c0eeedc5a27c3850ce591dab54bac7fd7baa8ff4cc279c77",
+    "Exchange.lean": "7d50eea98d3468bf35989dd818e7688887568f254d9a79a232b002d58e7f3918",
+    "Forest.lean": "c338f398a0addf8f8d44815b148d74997531be77120a41bf1d409e675a32b30e",
+    "Input.lean": "5b1b55dee0b5ee3936ad921cffd820ceffb27b9822255d6a9b0b7a2494ceecf8",
+    "Intervals.lean": "83a01ca147270f3041edeb56c6ce0427f040cc6120b905ae02b1be4d8d6ec877",
+    "Local.lean": "b15937e7b0bc8d735c9635c00c829b99d95b6c5ba74490fdba132c85a3b11f45",
+    "Main.lean": "85807fddbf7c7fb3edaa999a8de9c0c830e7dde6426db67bca308fb1cb7d8373",
+    "Merge.lean": "2c3649786dd0752bae453001b0789d32a30e8d9359d81f2dffff7d4d7dee9d62",
+    "Normalize.lean": "3a9296311daddd2cf8348e54b9d038f3d08bbaa082567eda4fd5ee4445a39cbf",
+    "Opening.lean": "67957c95d16695101e48ebc0f6a569298d3eb0975fa27ed9df0ea32e486f5709",
+    "Order.lean": "af15caaf56d9ff3640c071a7156bc08112d644fd055cbc6334127dd180880990",
+    "PaperCore.lean": "610c176d39c8c9716c125292ef9c638e59b753db338003dcd10eeeb4113742a8",
+    "Prices.lean": "de4a0374439ed0ebd9c99e0a481189c15810d2b74393b7bdec64005d29694ca3",
+    "Reassembly.lean": "e4b5185854d65950a83162750420a52b337197b15aa7839e828315d7a272c2df",
+    "Residues.lean": "0f8a66c3de86d57765c64e0a58fff60815911a239da88eeb0dfc853b094e5ee0",
+    "Resource.lean": "c5d1bb940df94f27744def1e56fdc9aeb59af4195713adcc2445cf2b9a8cfed9",
+    "Responsibility.lean": "135c29ae3c5d24e287c28917c5e257a64f5892988550dc948a08ad62ff663e0d",
+    "Ring.lean": "88c7bdb4718bb34e254fc4248d08c317f2f7d8c360c9ead10fa762f79e88542b",
+    "Shorten.lean": "583fa01d72faf79fc9bd9df9df099ac0cbf5ffa73f1e99054c87cfaea22561b9",
+    "StarPrice.lean": "f5c25ab9ecadcf431e4ed125ba012e03b46d242c01359d524ec28116317cd8b0",
+    "StarRatio.lean": "84b2b44da03e8d69c24b31602ee99d223c2a6ba2aadd2300c192922f69281a4d",
+    "StarState.lean": "adda3b9d61b27ded9197fb0098c7bc3c2b3c766eeaec0edc53496dd153e6ab03",
+    "Stopping.lean": "8c22978546f9606fc6d8d508f9ef0c05b5462ede08a56647eb2e6e7d04f21537",
+    "Thin.lean": "6c45b7603fcdae6c55622ffa9c9cb1f12c682604f462949be8ddd723095bde1b",
+    "Tightness.lean": "7ac7c21e9a4a2ccab70ad3bb2845a7963476058f05111fa94ffe0c797338b20a",
+    "Tours.lean": "5553c2225e073a6f125db0a25e81c410a503b6eaef4637e5df6657a67ead43de"
+  },
+  "index": {
+    "RingAug.weight_nonneg": {
+      "file": "src/Accounting.lean",
+      "line": 25
+    },
+    "RingAug.weight_sum": {
+      "file": "src/Accounting.lean",
+      "line": 32
+    },
+    "RingAug.charge_identity": {
+      "file": "src/Accounting.lean",
+      "line": 41
+    },
+    "RingAug.account": {
+      "file": "src/Accounting.lean",
+      "line": 45
+    },
+    "RingAug.potential_bounds": {
+      "file": "src/Accounting.lean",
+      "line": 51
+    },
+    "RingAug.loss_scalar": {
+      "file": "src/Accounting.lean",
+      "line": 61
+    },
+    "RingAug.one_copy": {
+      "file": "src/Accounting.lean",
+      "line": 70
+    },
+    "RingAug.remaining": {
+      "file": "src/Accounting.lean",
+      "line": 90
+    },
+    "RingAug.exchange_bound": {
+      "file": "src/Accounting.lean",
+      "line": 102
+    },
+    "RingAug.image_of_provenance": {
+      "file": "src/Accounting.lean",
+      "line": 115
+    },
+    "RingAug.tree_output": {
+      "file": "src/Algorithm.lean",
+      "line": 22
+    },
+    "RingAug.implementation.maximum": {
+      "file": "src/Algorithm.lean",
+      "line": 71
+    },
+    "RingAug.implementation.chosen": {
+      "file": "src/Algorithm.lean",
+      "line": 76
+    },
+    "RingAug.implementation.fees_nonneg": {
+      "file": "src/Algorithm.lean",
+      "line": 91
+    },
+    "RingAug.implementation.aggregate": {
+      "file": "src/Algorithm.lean",
+      "line": 93
+    },
+    "RingAug.implementation.gain_decrease": {
+      "file": "src/Algorithm.lean",
+      "line": 104
+    },
+    "RingAug.implementation.initial_bound": {
+      "file": "src/Algorithm.lean",
+      "line": 114
+    },
+    "RingAug.implementation.feasible": {
+      "file": "src/Algorithm.lean",
+      "line": 124
+    },
+    "RingAug.implementation.trace": {
+      "file": "src/Algorithm.lean",
+      "line": 126
+    },
+    "RingAug.implementation.algorithm_one": {
+      "file": "src/Algorithm.lean",
+      "line": 139
+    },
+    "RingAug.Star.column": {
+      "file": "src/Barrier.lean",
+      "line": 23
+    },
+    "RingAug.Star.row": {
+      "file": "src/Barrier.lean",
+      "line": 41
+    },
+    "RingAug.Star.barrier": {
+      "file": "src/Barrier.lean",
+      "line": 72
+    },
+    "RingAug.harm_le": {
+      "file": "src/Base.lean",
+      "line": 23
+    },
+    "RingAug.Tree.numeric_convex": {
+      "file": "src/Blocks.lean",
+      "line": 15
+    },
+    "RingAug.Tree.owned": {
+      "file": "src/Blocks.lean",
+      "line": 19
+    },
+    "RingAug.Tree.root_out": {
+      "file": "src/Blocks.lean",
+      "line": 36
+    },
+    "RingAug.Tree.not_touched": {
+      "file": "src/Blocks.lean",
+      "line": 40
+    },
+    "RingAug.Tree.component_bounds": {
+      "file": "src/Blocks.lean",
+      "line": 53
+    },
+    "RingAug.Tree.delete_iff": {
+      "file": "src/Blocks.lean",
+      "line": 70
+    },
+    "RingAug.Tree.blocks": {
+      "file": "src/Blocks.lean",
+      "line": 96
+    },
+    "RingAug.component_lift_iff": {
+      "file": "src/Cuts.lean",
+      "line": 24
+    },
+    "RingAug.ring_coverage": {
+      "file": "src/Cuts.lean",
+      "line": 67
+    },
+    "RingAug.recover": {
+      "file": "src/Cuts.lean",
+      "line": 87
+    },
+    "RingAug.output_bound": {
+      "file": "src/Cuts.lean",
+      "line": 93
+    },
+    "RingAug.certificate_recovers": {
+      "file": "src/Cuts.lean",
+      "line": 105
+    },
+    "RingAug.optimum_exists": {
+      "file": "src/Cuts.lean",
+      "line": 114
+    },
+    "RingAug.cover_sum": {
+      "file": "src/Decomposition.lean",
+      "line": 11
+    },
+    "RingAug.packing_sum": {
+      "file": "src/Decomposition.lean",
+      "line": 32
+    },
+    "RingAug.representatives": {
+      "file": "src/Decomposition.lean",
+      "line": 63
+    },
+    "RingAug.representative_gain": {
+      "file": "src/Decomposition.lean",
+      "line": 76
+    },
+    "RingAug.compare_best": {
+      "file": "src/Decomposition.lean",
+      "line": 94
+    },
+    "RingAug.assembly.membership": {
+      "file": "src/Exchange.lean",
+      "line": 42
+    },
+    "RingAug.assembly.oldonly": {
+      "file": "src/Exchange.lean",
+      "line": 47
+    },
+    "RingAug.assembly.emptyold": {
+      "file": "src/Exchange.lean",
+      "line": 51
+    },
+    "RingAug.assembly.bound": {
+      "file": "src/Exchange.lean",
+      "line": 59
+    },
+    "RingAug.assembly.bill": {
+      "file": "src/Exchange.lean",
+      "line": 94
+    },
+    "RingAug.assembly.execute": {
+      "file": "src/Exchange.lean",
+      "line": 111
+    },
+    "RingAug.Tours.restrict": {
+      "file": "src/Forest.lean",
+      "line": 16
+    },
+    "RingAug.Tours.nested": {
+      "file": "src/Forest.lean",
+      "line": 23
+    },
+    "RingAug.Tours.many": {
+      "file": "src/Forest.lean",
+      "line": 27
+    },
+    "RingAug.Tours.batch": {
+      "file": "src/Forest.lean",
+      "line": 40
+    },
+    "RingAug.tour_input.order": {
+      "file": "src/Input.lean",
+      "line": 52
+    },
+    "RingAug.tour_input.root_kept": {
+      "file": "src/Input.lean",
+      "line": 56
+    },
+    "RingAug.tour_input.higher": {
+      "file": "src/Input.lean",
+      "line": 67
+    },
+    "RingAug.tour_input.span": {
+      "file": "src/Input.lean",
+      "line": 76
+    },
+    "RingAug.tour_input.incidence": {
+      "file": "src/Input.lean",
+      "line": 92
+    },
+    "RingAug.Interval.reroot": {
+      "file": "src/Intervals.lean",
+      "line": 13
+    },
+    "RingAug.Interval.drop_at": {
+      "file": "src/Intervals.lean",
+      "line": 26
+    },
+    "RingAug.Interval.deletion": {
+      "file": "src/Intervals.lean",
+      "line": 49
+    },
+    "RingAug.Interval.local_drop": {
+      "file": "src/Intervals.lean",
+      "line": 64
+    },
+    "RingAug.Interval.spans_iff": {
+      "file": "src/Intervals.lean",
+      "line": 79
+    },
+    "RingAug.Tree.sandwich": {
+      "file": "src/Local.lean",
+      "line": 25
+    },
+    "RingAug.Tree.subspan": {
+      "file": "src/Local.lean",
+      "line": 29
+    },
+    "RingAug.Tree.extremes": {
+      "file": "src/Local.lean",
+      "line": 33
+    },
+    "RingAug.Tree.member_descends": {
+      "file": "src/Local.lean",
+      "line": 45
+    },
+    "RingAug.Tree.flag": {
+      "file": "src/Local.lean",
+      "line": 52
+    },
+    "RingAug.Tree.contains_chain": {
+      "file": "src/Local.lean",
+      "line": 60
+    },
+    "RingAug.Tree.local_unique": {
+      "file": "src/Local.lean",
+      "line": 75
+    },
+    "RingAug.Tree.same_half": {
+      "file": "src/Local.lean",
+      "line": 91
+    },
+    "RingAug.Tree.child_same": {
+      "file": "src/Local.lean",
+      "line": 99
+    },
+    "RingAug.Tree.local_span": {
+      "file": "src/Local.lean",
+      "line": 107
+    },
+    "RingAug.Initial.pricing.monotone": {
+      "file": "src/Main.lean",
+      "line": 26
+    },
+    "RingAug.Initial.pricing.comparison_bound": {
+      "file": "src/Main.lean",
+      "line": 43
+    },
+    "RingAug.premises.init": {
+      "file": "src/Main.lean",
+      "line": 92
+    },
+    "RingAug.premises.certified_search": {
+      "file": "src/Main.lean",
+      "line": 129
+    },
+    "RingAug.transport": {
+      "file": "src/Main.lean",
+      "line": 145
+    },
+    "RingAug.Tours.extrema": {
+      "file": "src/Merge.lean",
+      "line": 18
+    },
+    "RingAug.Tours.cross_left": {
+      "file": "src/Merge.lean",
+      "line": 33
+    },
+    "RingAug.Tours.cross_right": {
+      "file": "src/Merge.lean",
+      "line": 39
+    },
+    "RingAug.Tours.from_left": {
+      "file": "src/Merge.lean",
+      "line": 45
+    },
+    "RingAug.Tours.can_switch": {
+      "file": "src/Merge.lean",
+      "line": 69
+    },
+    "RingAug.Tours.merge": {
+      "file": "src/Merge.lean",
+      "line": 88
+    },
+    "RingAug.merged.normalize": {
+      "file": "src/Normalize.lean",
+      "line": 24
+    },
+    "RingAug.merged.certified_result": {
+      "file": "src/Normalize.lean",
+      "line": 86
+    },
+    "RingAug.Tours.inject_on": {
+      "file": "src/Opening.lean",
+      "line": 12
+    },
+    "RingAug.Tours.break_exists": {
+      "file": "src/Opening.lean",
+      "line": 30
+    },
+    "RingAug.Tours.break_rank": {
+      "file": "src/Opening.lean",
+      "line": 40
+    },
+    "RingAug.Tours.last": {
+      "file": "src/Opening.lean",
+      "line": 60
+    },
+    "RingAug.Tours.unique_start": {
+      "file": "src/Opening.lean",
+      "line": 66
+    },
+    "RingAug.Tours.segment": {
+      "file": "src/Opening.lean",
+      "line": 90
+    },
+    "RingAug.Tours.open_and_compress": {
+      "file": "src/Opening.lean",
+      "line": 118
+    },
+    "RingAug.Tree.tail_below": {
+      "file": "src/Order.lean",
+      "line": 14
+    },
+    "RingAug.Tree.lower_depth": {
+      "file": "src/Order.lean",
+      "line": 23
+    },
+    "RingAug.Tree.nest": {
+      "file": "src/Order.lean",
+      "line": 31
+    },
+    "RingAug.Tree.under_arc": {
+      "file": "src/Order.lean",
+      "line": 38
+    },
+    "RingAug.Tree.last_interval": {
+      "file": "src/Order.lean",
+      "line": 68
+    },
+    "RingAug.Tree.between_path": {
+      "file": "src/Order.lean",
+      "line": 72
+    },
+    "RingAug.Tree.descendants_convex": {
+      "file": "src/Order.lean",
+      "line": 89
+    },
+    "RingAug.Tree.child": {
+      "file": "src/Order.lean",
+      "line": 99
+    },
+    "RingAug.Tree.sides": {
+      "file": "src/Order.lean",
+      "line": 106
+    },
+    "RingAug.Tree.side": {
+      "file": "src/Order.lean",
+      "line": 110
+    },
+    "SRAP.actual": {
+      "file": "src/PaperCore.lean",
+      "line": 23
+    },
+    "SRAP.forward": {
+      "file": "src/PaperCore.lean",
+      "line": 72
+    },
+    "SRAP.backward": {
+      "file": "src/PaperCore.lean",
+      "line": 80
+    },
+    "SRAP.intermediate": {
+      "file": "src/PaperCore.lean",
+      "line": 87
+    },
+    "SRAP.iterate": {
+      "file": "src/PaperCore.lean",
+      "line": 98
+    },
+    "SRAP.caps": {
+      "file": "src/PaperCore.lean",
+      "line": 110
+    },
+    "SRAP.shorten": {
+      "file": "src/PaperCore.lean",
+      "line": 136
+    },
+    "SRAP.splice": {
+      "file": "src/PaperCore.lean",
+      "line": 145
+    },
+    "SRAP.append": {
+      "file": "src/PaperCore.lean",
+      "line": 156
+    },
+    "SRAP.first_entry": {
+      "file": "src/PaperCore.lean",
+      "line": 163
+    },
+    "SRAP.open_path": {
+      "file": "src/PaperCore.lean",
+      "line": 177
+    },
+    "SRAP.open_cycle": {
+      "file": "src/PaperCore.lean",
+      "line": 191
+    },
+    "SRAP.glue": {
+      "file": "src/PaperCore.lean",
+      "line": 203
+    },
+    "SRAP.reach_cut": {
+      "file": "src/PaperCore.lean",
+      "line": 217
+    },
+    "SRAP.joint": {
+      "file": "src/PaperCore.lean",
+      "line": 233
+    },
+    "SRAP.flag_merge": {
+      "file": "src/PaperCore.lean",
+      "line": 256
+    },
+    "SRAP.sum_bound": {
+      "file": "src/PaperCore.lean",
+      "line": 277
+    },
+    "SRAP.budget": {
+      "file": "src/PaperCore.lean",
+      "line": 285
+    },
+    "SRAP.telescope": {
+      "file": "src/PaperCore.lean",
+      "line": 299
+    },
+    "SRAP.reverse_path": {
+      "file": "src/PaperCore.lean",
+      "line": 323
+    },
+    "SRAP.blocked_path": {
+      "file": "src/PaperCore.lean",
+      "line": 331
+    },
+    "SRAP.span_filled": {
+      "file": "src/PaperCore.lean",
+      "line": 344
+    },
+    "SRAP.drop_criterion": {
+      "file": "src/PaperCore.lean",
+      "line": 362
+    },
+    "SRAP.trap": {
+      "file": "src/PaperCore.lean",
+      "line": 400
+    },
+    "SRAP.linked_carry": {
+      "file": "src/PaperCore.lean",
+      "line": 439
+    },
+    "SRAP.exact_drop": {
+      "file": "src/PaperCore.lean",
+      "line": 447
+    },
+    "SRAP.untouched": {
+      "file": "src/PaperCore.lean",
+      "line": 465
+    },
+    "SRAP.up_depth": {
+      "file": "src/PaperCore.lean",
+      "line": 478
+    },
+    "SRAP.reattach": {
+      "file": "src/PaperCore.lean",
+      "line": 493
+    },
+    "SRAP.choose_crossing": {
+      "file": "src/PaperCore.lean",
+      "line": 525
+    },
+    "RingAug.Star.walk_lower": {
+      "file": "src/Prices.lean",
+      "line": 22
+    },
+    "RingAug.Star.quote_floor": {
+      "file": "src/Prices.lean",
+      "line": 39
+    },
+    "RingAug.Star.left_shorter": {
+      "file": "src/Prices.lean",
+      "line": 51
+    },
+    "RingAug.Star.right_shorter": {
+      "file": "src/Prices.lean",
+      "line": 54
+    },
+    "RingAug.Star.closer": {
+      "file": "src/Prices.lean",
+      "line": 57
+    },
+    "RingAug.Star.oriented": {
+      "file": "src/Prices.lean",
+      "line": 70
+    },
+    "RingAug.Star.closed_under_moves": {
+      "file": "src/Prices.lean",
+      "line": 81
+    },
+    "RingAug.Star.constant_bill": {
+      "file": "src/Prices.lean",
+      "line": 94
+    },
+    "RingAug.Star.best_price": {
+      "file": "src/Prices.lean",
+      "line": 104
+    },
+    "RingAug.Tree.back_to_base": {
+      "file": "src/Reassembly.lean",
+      "line": 19
+    },
+    "RingAug.Tree.simultaneous": {
+      "file": "src/Reassembly.lean",
+      "line": 34
+    },
+    "RingAug.Tree.preserved": {
+      "file": "src/Reassembly.lean",
+      "line": 47
+    },
+    "RingAug.merged.legal": {
+      "file": "src/Reassembly.lean",
+      "line": 88
+    },
+    "RingAug.merged.cycles": {
+      "file": "src/Reassembly.lean",
+      "line": 90
+    },
+    "RingAug.merged.compressors": {
+      "file": "src/Reassembly.lean",
+      "line": 111
+    },
+    "RingAug.merged.parent_exists": {
+      "file": "src/Reassembly.lean",
+      "line": 129
+    },
+    "RingAug.residues.cheap": {
+      "file": "src/Residues.lean",
+      "line": 30
+    },
+    "RingAug.comparison.restricted": {
+      "file": "src/Residues.lean",
+      "line": 67
+    },
+    "RingAug.Resource.fixed": {
+      "file": "src/Resource.lean",
+      "line": 13
+    },
+    "RingAug.Resource.input": {
+      "file": "src/Resource.lean",
+      "line": 14
+    },
+    "RingAug.Resource.poly.down": {
+      "file": "src/Resource.lean",
+      "line": 19
+    },
+    "RingAug.Resource.poly.mul": {
+      "file": "src/Resource.lean",
+      "line": 24
+    },
+    "RingAug.Resource.poly.add": {
+      "file": "src/Resource.lean",
+      "line": 31
+    },
+    "RingAug.Resource.poly.pow": {
+      "file": "src/Resource.lean",
+      "line": 42
+    },
+    "RingAug.Resource.copies": {
+      "file": "src/Resource.lean",
+      "line": 51
+    },
+    "RingAug.Resource.incidence": {
+      "file": "src/Resource.lean",
+      "line": 63
+    },
+    "RingAug.Resource.state_poly": {
+      "file": "src/Resource.lean",
+      "line": 75
+    },
+    "RingAug.Resource.search_poly": {
+      "file": "src/Resource.lean",
+      "line": 82
+    },
+    "RingAug.Tree.branch": {
+      "file": "src/Responsibility.lean",
+      "line": 11
+    },
+    "RingAug.Tree.outside_side": {
+      "file": "src/Responsibility.lean",
+      "line": 22
+    },
+    "RingAug.Tree.lca_between": {
+      "file": "src/Responsibility.lean",
+      "line": 34
+    },
+    "RingAug.Tree.meet_inside": {
+      "file": "src/Responsibility.lean",
+      "line": 65
+    },
+    "RingAug.Tree.unique_first": {
+      "file": "src/Responsibility.lean",
+      "line": 79
+    },
+    "RingAug.Tree.responsible_iff": {
+      "file": "src/Responsibility.lean",
+      "line": 96
+    },
+    "RingAug.Ring.proper": {
+      "file": "src/Ring.lean",
+      "line": 26
+    },
+    "RingAug.Ring.conditional_ring_search": {
+      "file": "src/Ring.lean",
+      "line": 37
+    },
+    "RingAug.Tree.length_exists": {
+      "file": "src/Shorten.lean",
+      "line": 15
+    },
+    "RingAug.Tree.depth_exists": {
+      "file": "src/Shorten.lean",
+      "line": 23
+    },
+    "RingAug.Tree.safe_move": {
+      "file": "src/Shorten.lean",
+      "line": 56
+    },
+    "RingAug.Tree.special_or_move": {
+      "file": "src/Shorten.lean",
+      "line": 74
+    },
+    "RingAug.Tree.decrease": {
+      "file": "src/Shorten.lean",
+      "line": 105
+    },
+    "RingAug.Tree.finish": {
+      "file": "src/Shorten.lean",
+      "line": 117
+    },
+    "RingAug.Tree.shorten_to_special": {
+      "file": "src/Shorten.lean",
+      "line": 133
+    },
+    "RingAug.Star.path_cut": {
+      "file": "src/StarPrice.lean",
+      "line": 26
+    },
+    "RingAug.Star.two_sides": {
+      "file": "src/StarPrice.lean",
+      "line": 37
+    },
+    "RingAug.Star.valid_target": {
+      "file": "src/StarPrice.lean",
+      "line": 56
+    },
+    "RingAug.Star.terminal_suffix": {
+      "file": "src/StarPrice.lean",
+      "line": 59
+    },
+    "RingAug.Star.missing_edges": {
+      "file": "src/StarPrice.lean",
+      "line": 78
+    },
+    "RingAug.Star.lower": {
+      "file": "src/StarPrice.lean",
+      "line": 124
+    },
+    "RingAug.Star.exact_price": {
+      "file": "src/StarPrice.lean",
+      "line": 146
+    },
+    "RingAug.Star.param": {
+      "file": "src/StarRatio.lean",
+      "line": 15
+    },
+    "RingAug.Star.count": {
+      "file": "src/StarRatio.lean",
+      "line": 23
+    },
+    "RingAug.Star.strictly_cheaper": {
+      "file": "src/StarRatio.lean",
+      "line": 28
+    },
+    "RingAug.Star.optimum": {
+      "file": "src/StarRatio.lean",
+      "line": 37
+    },
+    "RingAug.Star.no_gain": {
+      "file": "src/StarRatio.lean",
+      "line": 54
+    },
+    "RingAug.Star.path_feasible": {
+      "file": "src/StarRatio.lean",
+      "line": 68
+    },
+    "RingAug.Star.path_cost": {
+      "file": "src/StarRatio.lean",
+      "line": 74
+    },
+    "RingAug.Star.approaches": {
+      "file": "src/StarRatio.lean",
+      "line": 81
+    },
+    "RingAug.Star.asymptotic": {
+      "file": "src/StarRatio.lean",
+      "line": 95
+    },
+    "RingAug.Star.supported.diff": {
+      "file": "src/StarState.lean",
+      "line": 39
+    },
+    "RingAug.Star.supported.singleton_cut": {
+      "file": "src/StarState.lean",
+      "line": 42
+    },
+    "RingAug.Star.supported.only_path": {
+      "file": "src/StarState.lean",
+      "line": 50
+    },
+    "RingAug.Star.supported.pair_end": {
+      "file": "src/StarState.lean",
+      "line": 60
+    },
+    "RingAug.Star.supported.interval_pair": {
+      "file": "src/StarState.lean",
+      "line": 68
+    },
+    "RingAug.Star.supported.both_ends": {
+      "file": "src/StarState.lean",
+      "line": 75
+    },
+    "RingAug.Star.supported.unique": {
+      "file": "src/StarState.lean",
+      "line": 97
+    },
+    "RingAug.Star.supported.trap": {
+      "file": "src/StarState.lean",
+      "line": 105
+    },
+    "RingAug.Star.supported.interval_hit": {
+      "file": "src/StarState.lean",
+      "line": 115
+    },
+    "RingAug.Star.supported.all_path": {
+      "file": "src/StarState.lean",
+      "line": 125
+    },
+    "RingAug.stopped_ratio": {
+      "file": "src/Stopping.lean",
+      "line": 11
+    },
+    "RingAug.inexact_stop": {
+      "file": "src/Stopping.lean",
+      "line": 28
+    },
+    "RingAug.prefix_bound": {
+      "file": "src/Stopping.lean",
+      "line": 49
+    },
+    "RingAug.prefix_length": {
+      "file": "src/Stopping.lean",
+      "line": 65
+    },
+    "RingAug.first_halt": {
+      "file": "src/Stopping.lean",
+      "line": 80
+    },
+    "RingAug.Thin.revenue": {
+      "file": "src/Thin.lean",
+      "line": 14
+    },
+    "RingAug.Thin.compatible": {
+      "file": "src/Thin.lean",
+      "line": 42
+    },
+    "RingAug.Thin.boundary": {
+      "file": "src/Thin.lean",
+      "line": 70
+    },
+    "RingAug.Thin.flags": {
+      "file": "src/Thin.lean",
+      "line": 84
+    },
+    "RingAug.Thin.merge_value": {
+      "file": "src/Thin.lean",
+      "line": 97
+    },
+    "RingAug.Star.used": {
+      "file": "src/Tightness.lean",
+      "line": 15
+    },
+    "RingAug.Star.locked": {
+      "file": "src/Tightness.lean",
+      "line": 27
+    },
+    "RingAug.Star.private_phi": {
+      "file": "src/Tightness.lean",
+      "line": 46
+    },
+    "RingAug.Star.tight": {
+      "file": "src/Tightness.lean",
+      "line": 56
+    },
+    "RingAug.Star.subdivision": {
+      "file": "src/Tightness.lean",
+      "line": 88
+    },
+    "RingAug.Tours.link": {
+      "file": "src/Tours.lean",
+      "line": 20
+    },
+    "RingAug.Tours.inside": {
+      "file": "src/Tours.lean",
+      "line": 23
+    },
+    "RingAug.Tours.incoming": {
+      "file": "src/Tours.lean",
+      "line": 29
+    },
+    "RingAug.Tours.route": {
+      "file": "src/Tours.lean",
+      "line": 37
+    },
+    "RingAug.Tours.reroute": {
+      "file": "src/Tours.lean",
+      "line": 51
+    },
+    "RingAug.Tours.join": {
+      "file": "src/Tours.lean",
+      "line": 60
+    },
+    "RingAug.Tours.switched": {
+      "file": "src/Tours.lean",
+      "line": 93
+    },
+    "RingAug.Tours.valid_switch": {
+      "file": "src/Tours.lean",
+      "line": 106
+    },
+    "RingAug.Tours.first_in": {
+      "file": "src/Tours.lean",
+      "line": 116
+    }
+  }
+}

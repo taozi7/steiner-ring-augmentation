@@ -1,0 +1,7 @@
+*.olean
+*.pyc
+__pycache__/
+/rebuild/
+/replay/
+/deps/
+/tests/replay/

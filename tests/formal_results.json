@@ -1,0 +1,368 @@
+{
+  "solver": "Z3 4.13.3",
+  "refutations": 55,
+  "negative_controls": 5,
+  "all_premises_satisfiable": true,
+  "obligations": [
+    {
+      "id": "C01_shortening",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C02_splice",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C03_entered_walk_induction",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C04_unbounded_certificate_transfer",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C05_reverse_feasibility",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C06_one_predecessor",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C07_two_predecessors",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C08_zero_predecessors",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C09_physical_deduplication",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C10_three_cut",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C11_euler_two_occurrences",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "C12_without_between_fails",
+      "hypotheses": "sat",
+      "negated_goal": "sat",
+      "counterexample": "[l = 0, x = 2, h = 1, u = 1, v = 0]"
+    },
+    {
+      "id": "C13_copying_fails",
+      "hypotheses": "sat",
+      "negated_goal": "sat",
+      "counterexample": "[y2 = 4, p1 = 2, x = 2, p2 = 2, y1 = 3]"
+    },
+    {
+      "id": "G01_exit_has_second_exit",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G02_double_shortening",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G03_tail_swap_covers",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G04_open_outside",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G05_open_preserves_origin",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G06_prune_degree",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G07_cycle_backward_step",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G08_single_incoming",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G09_glue_rank",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G10_minimum_unreachable",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G11_old_depth_alone_fails",
+      "hypotheses": "sat",
+      "negated_goal": "sat",
+      "counterexample": "[moved = True,\n inside = True,\n dv = 1,\n kp = 0,\n hv = 2,\n dp = 1,\n kv = 0,\n hp = 1]"
+    },
+    {
+      "id": "G12_nested_root",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G13_non_crossing_interval",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "G14_alternating_endpoints",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P01_harmonic_drop",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P02_pair_bonus",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P03_new_copy",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P04_normalizing",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P05_sum_induction",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P06_one_round",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P07_argmax_scaling",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P08_good_gain",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P09_representatives_stop",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P10_final_ratio",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P11_zero_opt",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P12_progress_step",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P13_progress_induction",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P14_total_rounds",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "P15_loose_stopping_fails",
+      "hypotheses": "sat",
+      "negated_goal": "sat",
+      "counterexample": "[c = 13/5, total = 13/10, opt = 1, eps = 1/10, phi = 39/10]"
+    },
+    {
+      "id": "T01_parameters",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "T02_no_spokes",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "T03_spokes_present",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "T04_full_opt",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "T05_no_positive_exchange",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "T06_no_double_singleton",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "T07_copy_budget",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "T08_star_forces_increase",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "T09_gap_rate",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "T10_arbitrary_delta",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "T11_component_sum_step",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "D01_top_membership",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "D02_deepest",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "D03_hull_test",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "D04_exact_restrictions",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "D05_unique_bill",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "D06_closed_penalty",
+      "hypotheses": "sat",
+      "negated_goal": "unsat",
+      "proof_object": true
+    },
+    {
+      "id": "D07_omitting_closed_penalty",
+      "hypotheses": "sat",
+      "negated_goal": "sat",
+      "counterexample": "[seen_a = True, w = 1/2, covered = True]"
+    }
+  ]
+}

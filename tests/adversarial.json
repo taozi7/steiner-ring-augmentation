@@ -1,0 +1,21 @@
+{
+  "alternating_cycle_pairs": 6585,
+  "boundary_merges": 144335,
+  "compatible_cut_checks": 6957245,
+  "covers": 29004,
+  "deletion_tests": 29788,
+  "equal_span_pairs": 118816,
+  "four_vertex_cases": 28672,
+  "labels_above_zero": 123,
+  "long_paths": 39,
+  "max_label": 17,
+  "missing_flag_counterexamples": 1,
+  "nontrivial_width_tests": 4843,
+  "residue_partitions": 174024,
+  "root_span_exceptions": 255669,
+  "seed": 37434,
+  "status": "PASS",
+  "tail_exchanges": 8583,
+  "trivial_paths": 60861,
+  "witness_paths": 64923
+}
